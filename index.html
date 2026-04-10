@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Super Mario Galaxy (2026) - Official Movie Stream & Download HD</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Super Mario Galaxy (2026) - Watch Online & Download HD">
+    <meta name="description" content="Stream Super Mario Galaxy Movie 2026 in 4K Ultra HD. Fast servers, no registration required. Join Mario's cosmic adventure today!">
+    <meta property="og:image" content="https://alphacoders.com">
+
+    <style>
+        /* --- CSS STYLING --- */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background: radial-gradient(circle, #1b2735 0%, #090a0f 100%);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        #stars-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+        .star { position: absolute; background: white; border-radius: 50%; opacity: 0.5; animation: twinkle var(--duration) infinite; }
+        @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+
+        nav { display: flex; justify-content: space-between; padding: 15px 50px; align-items: center; background: rgba(0, 0, 0, 0.9); border-bottom: 1px solid #ffdf00; }
+        .logo { font-weight: bold; font-size: 24px; color: #ffdf00; text-transform: uppercase; letter-spacing: 2px; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+        /* WRAPPERS */
+        .ad-link { text-decoration: none; color: inherit; display: block; cursor: pointer; }
+
+        /* HERO SECTION */
+        .hero-flex { display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; margin: 40px 0; text-align: left; }
+        .poster-container { flex: 1; min-width: 300px; box-shadow: 0 0 30px rgba(79, 195, 247, 0.5); border-radius: 15px; overflow: hidden; border: 2px solid #4fc3f7; transition: 0.3s; }
+        .poster-container:hover { transform: scale(1.02); }
+        .poster-container img { width: 100%; display: block; }
+        .source-tag { font-size: 10px; color: #555; text-align: center; padding: 5px; background: #000; }
+
+        .hero-details { flex: 2; min-width: 300px; }
+        .hero-details h1 { font-size: 3.5rem; margin: 0; color: #ffdf00; text-shadow: 0 0 15px rgba(255, 223, 0, 0.4); }
+
+        /* TRAILER BOX */
+        .trailer-box {
+            position: relative; background: #000; width: 100%; height: 350px; margin: 30px 0;
+            border-radius: 15px; display: flex; align-items: center; justify-content: center;
+            overflow: hidden; border: 1px solid #333;
+        }
+        .trailer-box img { width: 100%; height: 100%; object-fit: cover; opacity: 0.5; }
+        .play-button { position: absolute; width: 70px; height: 70px; background: #e91e63; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 0 20px #e91e63; z-index: 2; }
+
+        /* BUTTONS */
+        .dl-btn { text-decoration: none; padding: 18px 30px; border-radius: 8px; font-weight: bold; display: inline-block; border: none; transition: 0.3s; margin: 5px; text-transform: uppercase; min-width: 200px; text-align: center; cursor: pointer; }
+        .dl-primary { background: #e91e63; color: white; }
+        .dl-secondary { background: #4fc3f7; color: #000; }
+        .dl-btn:hover { transform: translateY(-5px); filter: brightness(1.2); }
+
+        /* INFO SECTIONS */
+        .info-card { background: rgba(255,255,255,0.05); padding: 25px; border-radius: 15px; margin-bottom: 25px; }
+        .info-card h2 { color: #ffdf00; border-bottom: 1px solid #333; padding-bottom: 10px; margin-top: 0; }
+        .cast-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 15px; margin-top: 15px; }
+        .cast-item { background: rgba(0,0,0,0.3); padding: 15px; border-radius: 10px; text-align: center; }
+
+        /* LOADING OVERLAY */
+        #loading-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.98); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 10000; }
+        .spinner { width: 50px; height: 50px; border: 5px solid #333; border-top: 5px solid #ffdf00; border-radius: 50%; animation: spin 1s linear infinite; }
+        .progress-bar { width: 250px; height: 8px; background: #222; border-radius: 4px; margin-top: 20px; overflow: hidden; }
+        .progress-fill { width: 0%; height: 100%; background: #00ff00; transition: width 0.2s; }
+        .hidden { display: none !important; }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        /* ADS BOX DETECTOR */
+        .adsbox { height: 1px; width: 1px; position: absolute; left: -999px; top: -999px; }
+
+        @media (max-width: 768px) { .hero-flex { text-align: center; } .hero-details h1 { font-size: 2.5rem; } .dl-btn { width: 100%; } }
+    </style>
+</head>
+<body>
+
+    <!-- LOADING OVERLAY -->
+    <div id="loading-overlay" class="hidden">
+        <div class="spinner"></div>
+        <p id="loading-text" style="margin-top: 15px; font-weight: bold; color: white;">PREPARING SECURE STREAM...</p>
+        <div class="progress-bar"><div class="progress-fill"></div></div>
+    </div>
+
+    <div id="stars-container"></div>
+    
+    <nav>
+        <div class="logo">SUPER MARIO GALAXY MOVIE</div>
+        <div style="font-size: 12px; color: #00ff00; font-weight: bold; border: 1px solid #00ff00; padding: 2px 8px;">4K ULTRA HD</div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-flex">
+            <!-- POSTER -->
+            <a href="javascript:void(0)" onclick="startLoading('https://seenimplieddump.com/y719nk68?key=1450a6901c2c6488737e23d964a425bf')" class="ad-link">
+                <div class="poster-container">
+                    <img src="https://image.tmdb.org/t/p/original/6RmUnKyBfLu6MfC7sya2WXjyVut.jpg" alt="Poster">
+                    <div class="source-tag">Source: TMDB / Nintendo</div>
+                </div>
+            </a>
+            
+            <div class="hero-details">
+                <h1>Super Mario Galaxy Movie</h1>
+                <p style="color: #4fc3f7; font-weight: bold;">Full Movie Digital Release 2026</p>
+                <p>Experience the cosmic masterpiece. Mario travels across gravity-bending galaxies to rescue Princess Peach from Bowser's ultimate empire.</p>
+                
+                <!-- TRAILER -->
+                <a href="javascript:void(0)" onclick="startLoading('https://seenimplieddump.com/y719nk68?key=1450a6901c2c6488737e23d964a425bf')" class="ad-link">
+                    <div class="trailer-box">
+                        <img src="https://image.tmdb.org/t/p/original/bxf46m16sFNufB3l00SdAPSRBdq.jpg" alt="Trailer">
+                        <div class="play-button">▶</div>
+                        <p style="position:absolute; bottom:15px; font-weight:bold; letter-spacing:1px;">WATCH OFFICIAL TRAILER</p>
+                    </div>
+                </a>
+
+                <div style="margin-top: 10px;">
+                    <button onclick="startLoading('https://seenimplieddump.com/y719nk68?key=1450a6901c2c6488737e23d964a425bf')" class="dl-btn dl-primary">Watch Full Movie</button>
+                    <button onclick="startLoading('https://seenimplieddump.com/y719nk68?key=1450a6901c2c6488737e23d964a425bf')" class="dl-btn dl-secondary">Download HD (4.2GB)</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="info-card">
+            <h2>Synopsis</h2>
+            <p>When Bowser launches a diabolical plan to rule the center of the universe, Mario must team up with the celestial Rosalina and a brave band of Lumas. Together, they embark on a gravity-defying journey planet by planet to save the cosmos from total destruction.</p>
+        </section>
+
+        <section class="info-card">
+            <h2>Cast & Crew</h2>
+            <div class="cast-grid">
+                <div class="cast-item"><strong>Chris Pratt</strong><br><small>as Mario</small></div>
+                <div class="cast-item"><strong>Anya Taylor-Joy</strong><br><small>as Peach</small></div>
+                <div class="cast-item"><strong>Jack Black</strong><br><small>as Bowser</small></div>
+                <div class="cast-item"><strong>Rosalind Pike</strong><br><small>as Rosalina</small></div>
+            </div>
+        </section>
+
+        <section class="info-card">
+            <h2>Viewer Reviews</h2>
+            <div style="border-bottom: 1px solid #222; padding: 10px 0;">
+                <span style="color:#ffdf00">★★★★★</span> <strong>"Insane Visuals!"</strong> - <em>MovieLover26</em>
+                <p style="font-size: 14px; color: #bbb; margin-top: 5px;">The 4K stream is crystal clear. I've been waiting for this movie for years!</p>
+            </div>
+            <div style="padding: 10px 0;">
+                <span style="color:#ffdf00">★★★★★</span> <strong>"Fastest Server"</strong> - <em>GamerAdmin</em>
+                <p style="font-size: 14px; color: #bbb; margin-top: 5px;">Download took only 5 minutes. Best quality found so far.</p>
+            </div>
+        </section>
+    </div>
+
+    <footer style="padding: 30px; text-align: center; color: #444; font-size: 11px;">
+        &copy; 2026 Galaxy Cinema Distribution. Poster & Assets credited to Nintendo/TMDB.
+    </footer>
+
+    <script>
+        // 1. STAR FIELD
+        const starBox = document.getElementById('stars-container');
+        for (let i = 0; i < 150; i++) {
+            const s = document.createElement('div');
+            s.className = 'star';
+            s.style.left = Math.random() * 100 + "%";
+            s.style.top = Math.random() * 100 + "%";
+            s.style.width = s.style.height = Math.random() * 2 + "px";
+            s.style.setProperty('--duration', (Math.random() * 3 + 2) + "s");
+            starBox.appendChild(s);
+        }
+
+        // 2. ANTI-ADBLOCK & LOADING LOGIC
+        function startLoading(adLink) {
+            const overlay = document.getElementById('loading-overlay');
+            const fill = document.querySelector('.progress-fill');
+            const txt = document.getElementById('loading-text');
+
+            // Detect AdBlock
+            const testAd = document.createElement('div');
+            testAd.innerHTML = '&nbsp;';
+            testAd.className = 'adsbox';
+            document.body.appendChild(testAd);
+
+            overlay.classList.remove('hidden');
+            
+            setTimeout(() => {
+                if (testAd.offsetHeight === 0) {
+                    txt.innerHTML = "<span style='color:#ff4444'>ERROR: ADBLOCK DETECTED!</span><br><small>Please disable AdBlock to access the server.</small>";
+                    fill.style.background = "#ff4444";
+                    setTimeout(() => overlay.classList.add('hidden'), 3000);
+                } else {
+                    let p = 0;
+                    const inv = setInterval(() => {
+                        p += 10;
+                        fill.style.width = p + "%";
+                        if(p === 40) txt.innerText = "DECRYPTING STREAM...";
+                        if(p === 80) txt.innerText = "BYPASSING FIREWALL...";
+                        if (p >= 100) {
+                            clearInterval(inv);
+                            window.location.href = adLink;
+                            setTimeout(() => { overlay.classList.add('hidden'); fill.style.width="0%"; }, 1000);
+                        }
+                    }, 150);
+                }
+                testAd.remove();
+            }, 500);
+        }
+    </script>
+    
+    <!-- PASTE ADSTERRA POPUNDER/SOCIAL BAR HERE -->
+</body>
+</html>
